@@ -67,4 +67,4 @@
 
  File an issue: **<https://github.com/ariinyume/DLsiteFloat/issues>**
 
- License: GPL-3.0-or-later
+ License: MIT + NO CLAUDE License (MITNC-1.0, source-available, not OSI open source) — prohibits Anthropic / Claude use; full terms in the main repository's [LICENSE](https://github.com/ariinyume/DLsiteFloat/blob/main/LICENSE)

@@ -67,4 +67,4 @@
 
  提交 Issue：**<https://github.com/ariinyume/DLsiteFloat/issues>**
 
- 授權條款：GPL-3.0-or-later
+ 授權條款：MIT + NO CLAUDE License（MITNC-1.0，source-available，非 OSI 開源）—— 禁止 Anthropic / Claude 使用；完整條款見主倉庫 [LICENSE](https://github.com/ariinyume/DLsiteFloat/blob/main/LICENSE)
